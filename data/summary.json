@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T04:54:55Z",
+ "updated": "2026-11-28T14:03:50Z",
  "periods": [
   {
    "t": 1794884911.0,
@@ -32,10 +32,10 @@
    "net_deposits": 682.334496,
    "pnl_start": 36.375638,
    "start_value": 718.710134,
-   "end_pnl": 39.571961,
+   "end_pnl": 39.571841,
    "end_value": 721.89501,
-   "gain": 3.196323,
-   "return": 0.004447304760002173
+   "gain": 3.196203,
+   "return": 0.00444713779421955
   }
  ],
  "capital_flows": [
@@ -96,6 +96,6 @@
   "trade_count": 34,
   "net_deposits": 682.334496,
   "pnl_vs_deposits": 39.56051400000001,
-  "time_weighted_return": 0.13135834103469124
+  "time_weighted_return": 0.1313581529729282
  }
 }
