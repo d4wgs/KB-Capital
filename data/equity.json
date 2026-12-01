@@ -257,5 +257,12 @@
   "positions": 68.12,
   "cash": 790.56,
   "net_deposits": 823.96
+ },
+ {
+  "t": "2026-12-01T12:19:51Z",
+  "total": 866.76,
+  "positions": 76.2,
+  "cash": 790.56,
+  "net_deposits": 823.96
  }
 ]
