@@ -1,5 +1,31 @@
 [
  {
+  "time": "2026-12-02T04:45:25Z",
+  "type": "TRADE",
+  "side": "SELL",
+  "title": "Will Elon Musk post 380-399 tweets from November 27 to December 4, 2026?",
+  "slug": "elon-musk-of-tweets-november-27-december-4-2026-380-399",
+  "event_slug": "elon-musk-of-tweets-november-27-december-4-2026",
+  "outcome": "Yes",
+  "shares": 50.0,
+  "usdc": 5.9472,
+  "price": 0.12,
+  "tx": "0x7ef3375d69e15344fdbdf13bf792ea207d311b5b40ab83189668334984b0feb3"
+ },
+ {
+  "time": "2026-12-02T04:44:07Z",
+  "type": "TRADE",
+  "side": "SELL",
+  "title": "Will Elon Musk post 280-299 tweets from November 27 to December 4, 2026?",
+  "slug": "elon-musk-of-tweets-november-27-december-4-2026-280-299",
+  "event_slug": "elon-musk-of-tweets-november-27-december-4-2026",
+  "outcome": "Yes",
+  "shares": 50.0,
+  "usdc": 1.03973,
+  "price": 0.021,
+  "tx": "0x26309adf1d2d5ce301c0362625f2de1a9a0f07d8848d6fdc180716a9d45dbd37"
+ },
+ {
   "time": "2026-11-30T20:46:24Z",
   "type": "TRADE",
   "side": "BUY",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:19:51Z",
+ "updated": "2026-12-02T11:00:53Z",
  "periods": [
   {
    "t": 1794884911.0,
@@ -39,15 +39,27 @@
   },
   {
    "t": 1795981366.0,
-   "end_t": null,
+   "end_t": 1796151974.0,
    "flow": 141.626786,
    "net_deposits": 823.961282,
    "pnl_start": 40.591584,
    "start_value": 864.552866,
-   "end_pnl": 37.654055,
-   "end_value": 866.755151,
-   "gain": -2.937529,
-   "return": -0.0033977436378077983
+   "end_pnl": 43.353254,
+   "end_value": 867.314536,
+   "gain": 2.76167,
+   "return": 0.003194333289041462
+  },
+  {
+   "t": 1796151974.0,
+   "end_t": null,
+   "flow": 50.0,
+   "net_deposits": 873.961282,
+   "pnl_start": 43.353254,
+   "start_value": 917.314536,
+   "end_pnl": 48.340059,
+   "end_value": 929.341881,
+   "gain": 4.986805,
+   "return": 0.005436308707965353
   }
  ],
  "capital_flows": [
@@ -86,36 +98,40 @@
   {
    "t": 1795981366.0,
    "amount": 138.676575
+  },
+  {
+   "t": 1796151974.0,
+   "amount": 50.0
   }
  ],
  "wallet": "0x03e1859bcc5293ff3e2c4e9cb483dc76048d5f2d",
- "total_value": 866.755151,
- "positions_value": 76.1961,
- "cash": 790.559051,
+ "total_value": 929.341881,
+ "positions_value": 81.7959,
+ "cash": 847.545981,
  "trade_delay_hours": 0.0,
  "metrics": {
-  "closed_count": 10,
+  "closed_count": 11,
   "wins": 6,
-  "losses": 4,
-  "win_rate": 0.6,
-  "avg_win": 10.776616666666667,
-  "avg_loss": -7.3595,
-  "profit_factor": 2.1964705482709426,
+  "losses": 5,
+  "win_rate": 0.5454545454545454,
+  "avg_win": 10.776233333333332,
+  "avg_loss": -7.1196399999999995,
+  "profit_factor": 1.8163109370698518,
   "best": 38.95,
   "worst": -10.5,
   "best_title": "Will Elon Musk post 240-259 tweets from November 20 to November 27, 2026?",
   "worst_title": "Will Elon Musk post 260-279 tweets from November 20 to November 27, 2026?",
-  "realized_pnl": 35.2217,
-  "unrealized_pnl": 7.5846,
-  "total_pnl": 42.8063,
-  "open_count": 6,
-  "open_cost": 68.6115,
-  "largest_position_pct": 0.27166744754652794,
+  "realized_pnl": 27.3564,
+  "unrealized_pnl": 28.0341,
+  "total_pnl": 55.3905,
+  "open_count": 5,
+  "open_cost": 53.7616,
+  "largest_position_pct": 0.3282560617341456,
   "markets_traded": 16,
-  "volume_usdc": 1133.165301,
-  "trade_count": 58,
-  "net_deposits": 823.961282,
-  "pnl_vs_deposits": 42.79386899999997,
-  "time_weighted_return": 0.12910678021569133
+  "volume_usdc": 1140.2153,
+  "trade_count": 60,
+  "net_deposits": 873.961282,
+  "pnl_vs_deposits": 55.38059899999996,
+  "time_weighted_return": 0.14275408941944612
  }
 }
