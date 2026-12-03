@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:00:53Z",
+ "updated": "2026-12-03T13:16:26Z",
  "periods": [
   {
    "t": 1794884911.0,
@@ -56,10 +56,10 @@
    "net_deposits": 873.961282,
    "pnl_start": 43.353254,
    "start_value": 917.314536,
-   "end_pnl": 48.340059,
-   "end_value": 929.341881,
-   "gain": 4.986805,
-   "return": 0.005436308707965353
+   "end_pnl": 73.064274,
+   "end_value": 943.270501,
+   "gain": 29.71102,
+   "return": 0.032389130264474514
   }
  ],
  "capital_flows": [
@@ -105,33 +105,33 @@
   }
  ],
  "wallet": "0x03e1859bcc5293ff3e2c4e9cb483dc76048d5f2d",
- "total_value": 929.341881,
- "positions_value": 81.7959,
- "cash": 847.545981,
+ "total_value": 943.270501,
+ "positions_value": 100.8851,
+ "cash": 842.385401,
  "trade_delay_hours": 0.0,
  "metrics": {
-  "closed_count": 11,
+  "closed_count": 13,
   "wins": 6,
-  "losses": 5,
-  "win_rate": 0.5454545454545454,
+  "losses": 7,
+  "win_rate": 0.46153846153846156,
   "avg_win": 10.776233333333332,
-  "avg_loss": -7.1196399999999995,
-  "profit_factor": 1.8163109370698518,
+  "avg_loss": -6.645657142857142,
+  "profit_factor": 1.3898958718475654,
   "best": 38.95,
   "worst": -10.5,
   "best_title": "Will Elon Musk post 240-259 tweets from November 20 to November 27, 2026?",
   "worst_title": "Will Elon Musk post 260-279 tweets from November 20 to November 27, 2026?",
-  "realized_pnl": 27.3564,
-  "unrealized_pnl": 28.0341,
-  "total_pnl": 55.3905,
-  "open_count": 5,
-  "open_cost": 53.7616,
-  "largest_position_pct": 0.3282560617341456,
+  "realized_pnl": 18.137800000000002,
+  "unrealized_pnl": 51.1816,
+  "total_pnl": 69.3194,
+  "open_count": 3,
+  "open_cost": 49.7033,
+  "largest_position_pct": 0.5435936525810056,
   "markets_traded": 16,
-  "volume_usdc": 1140.2153,
-  "trade_count": 60,
+  "volume_usdc": 1157.29498,
+  "trade_count": 64,
   "net_deposits": 873.961282,
-  "pnl_vs_deposits": 55.38059899999996,
-  "time_weighted_return": 0.14275408941944612
+  "pnl_vs_deposits": 69.30921899999998,
+  "time_weighted_return": 0.17338800107385355
  }
 }
