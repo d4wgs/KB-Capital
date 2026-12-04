@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:16:26Z",
+ "updated": "2026-12-04T08:19:32Z",
  "periods": [
   {
    "t": 1794884911.0,
@@ -56,10 +56,10 @@
    "net_deposits": 873.961282,
    "pnl_start": 43.353254,
    "start_value": 917.314536,
-   "end_pnl": 73.064274,
-   "end_value": 943.270501,
-   "gain": 29.71102,
-   "return": 0.032389130264474514
+   "end_pnl": 54.273429,
+   "end_value": 927.198151,
+   "gain": 10.920175,
+   "return": 0.01190450447631411
   }
  ],
  "capital_flows": [
@@ -105,33 +105,33 @@
   }
  ],
  "wallet": "0x03e1859bcc5293ff3e2c4e9cb483dc76048d5f2d",
- "total_value": 943.270501,
- "positions_value": 100.8851,
- "cash": 842.385401,
+ "total_value": 927.198151,
+ "positions_value": 33.6277,
+ "cash": 893.570451,
  "trade_delay_hours": 0.0,
  "metrics": {
-  "closed_count": 13,
+  "closed_count": 15,
   "wins": 6,
-  "losses": 7,
-  "win_rate": 0.46153846153846156,
+  "losses": 9,
+  "win_rate": 0.4,
   "avg_win": 10.776233333333332,
-  "avg_loss": -6.645657142857142,
-  "profit_factor": 1.3898958718475654,
+  "avg_loss": -6.1716444444444445,
+  "profit_factor": 1.1640585617375523,
   "best": 38.95,
   "worst": -10.5,
   "best_title": "Will Elon Musk post 240-259 tweets from November 20 to November 27, 2026?",
   "worst_title": "Will Elon Musk post 260-279 tweets from November 20 to November 27, 2026?",
-  "realized_pnl": 18.137800000000002,
-  "unrealized_pnl": 51.1816,
-  "total_pnl": 69.3194,
-  "open_count": 3,
-  "open_cost": 49.7033,
-  "largest_position_pct": 0.5435936525810056,
+  "realized_pnl": 27.408300000000004,
+  "unrealized_pnl": 25.8396,
+  "total_pnl": 53.2479,
+  "open_count": 1,
+  "open_cost": 7.7879,
+  "largest_position_pct": 0.9999970262610884,
   "markets_traded": 16,
-  "volume_usdc": 1157.29498,
-  "trade_count": 64,
+  "volume_usdc": 1208.51266,
+  "trade_count": 70,
   "net_deposits": 873.961282,
-  "pnl_vs_deposits": 69.30921899999998,
-  "time_weighted_return": 0.17338800107385355
+  "pnl_vs_deposits": 53.23686900000007,
+  "time_weighted_return": 0.15010568106322175
  }
 }
