@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:19:32Z",
+ "updated": "2026-12-04T17:08:41Z",
  "periods": [
   {
    "t": 1794884911.0,
@@ -56,10 +56,10 @@
    "net_deposits": 873.961282,
    "pnl_start": 43.353254,
    "start_value": 917.314536,
-   "end_pnl": 54.273429,
-   "end_value": 927.198151,
-   "gain": 10.920175,
-   "return": 0.01190450447631411
+   "end_pnl": 67.873323,
+   "end_value": 941.820451,
+   "gain": 24.520069,
+   "return": 0.026730274118320522
   }
  ],
  "capital_flows": [
@@ -105,33 +105,33 @@
   }
  ],
  "wallet": "0x03e1859bcc5293ff3e2c4e9cb483dc76048d5f2d",
- "total_value": 927.198151,
- "positions_value": 33.6277,
- "cash": 893.570451,
+ "total_value": 941.820451,
+ "positions_value": 0.0,
+ "cash": 941.820451,
  "trade_delay_hours": 0.0,
  "metrics": {
-  "closed_count": 15,
-  "wins": 6,
+  "closed_count": 16,
+  "wins": 7,
   "losses": 9,
-  "win_rate": 0.4,
-  "avg_win": 10.776233333333332,
+  "win_rate": 0.4375,
+  "avg_win": 17.630828571428573,
   "avg_loss": -6.1716444444444445,
-  "profit_factor": 1.1640585617375523,
-  "best": 38.95,
+  "profit_factor": 2.2219145626593306,
+  "best": 58.7584,
   "worst": -10.5,
-  "best_title": "Will Elon Musk post 240-259 tweets from November 20 to November 27, 2026?",
+  "best_title": "Will Elon Musk post 340-359 tweets from November 27 to December 4, 2026?",
   "worst_title": "Will Elon Musk post 260-279 tweets from November 20 to November 27, 2026?",
-  "realized_pnl": 27.408300000000004,
-  "unrealized_pnl": 25.8396,
-  "total_pnl": 53.2479,
-  "open_count": 1,
-  "open_cost": 7.7879,
-  "largest_position_pct": 0.9999970262610884,
+  "realized_pnl": 67.87100000000001,
+  "unrealized_pnl": 0,
+  "total_pnl": 67.87100000000001,
+  "open_count": 0,
+  "open_cost": 0,
+  "largest_position_pct": null,
   "markets_traded": 16,
-  "volume_usdc": 1208.51266,
-  "trade_count": 70,
+  "volume_usdc": 1256.76266,
+  "trade_count": 73,
   "net_deposits": 873.961282,
-  "pnl_vs_deposits": 53.23686900000007,
-  "time_weighted_return": 0.15010568106322175
+  "pnl_vs_deposits": 67.85916900000007,
+  "time_weighted_return": 0.1669562848662265
  }
 }
