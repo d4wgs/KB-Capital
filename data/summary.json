@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:59:43Z",
+ "updated": "2026-12-08T01:49:41Z",
  "periods": [
   {
    "t": 1794884911.0,
@@ -51,15 +51,27 @@
   },
   {
    "t": 1796151974.0,
-   "end_t": null,
+   "end_t": 1796670836.0,
    "flow": 50.0,
    "net_deposits": 873.961282,
    "pnl_start": 43.353254,
    "start_value": 917.314536,
-   "end_pnl": 42.097792,
-   "end_value": 877.089911,
-   "gain": -1.255462,
-   "return": -0.0013686276088837662
+   "end_pnl": 4.743192,
+   "end_value": 878.704474,
+   "gain": -38.610062,
+   "return": -0.04209031960657822
+  },
+  {
+   "t": 1796670836.0,
+   "end_t": null,
+   "flow": -404.0,
+   "net_deposits": 469.961282,
+   "pnl_start": 4.743192,
+   "start_value": 474.704474,
+   "end_pnl": 4.743192,
+   "end_value": 458.794621,
+   "gain": 0.0,
+   "return": 0.0
   }
  ],
  "capital_flows": [
@@ -102,36 +114,44 @@
   {
    "t": 1796151974.0,
    "amount": 50.0
+  },
+  {
+   "t": 1796670755.0,
+   "amount": -2.0
+  },
+  {
+   "t": 1796670836.0,
+   "amount": -402.0
   }
  ],
  "wallet": "0x03e1859bcc5293ff3e2c4e9cb483dc76048d5f2d",
- "total_value": 877.089911,
- "positions_value": 24.7512,
- "cash": 852.338711,
+ "total_value": 458.79462099999995,
+ "positions_value": 1.7947,
+ "cash": 456.999921,
  "trade_delay_hours": 0.0,
  "metrics": {
-  "closed_count": 16,
+  "closed_count": 19,
   "wins": 7,
-  "losses": 9,
-  "win_rate": 0.4375,
+  "losses": 12,
+  "win_rate": 0.3684210526315789,
   "avg_win": 17.631314285714286,
-  "avg_loss": -6.171766666666667,
-  "profit_factor": 2.2219317717419287,
+  "avg_loss": -6.275408333333334,
+  "profit_factor": 1.638926550596309,
   "best": 58.7618,
-  "worst": -10.5,
+  "worst": -13.203,
   "best_title": "Will Elon Musk post 340-359 tweets from November 27 to December 4, 2026?",
-  "worst_title": "Will Elon Musk post 260-279 tweets from November 20 to November 27, 2026?",
-  "realized_pnl": 67.8733,
-  "unrealized_pnl": -64.7306,
-  "total_pnl": 3.142700000000005,
-  "open_count": 6,
-  "open_cost": 89.4817,
-  "largest_position_pct": 0.29291509098548757,
+  "worst_title": "Will Elon Musk post 260-279 tweets from December 4 to December 11, 2026?",
+  "realized_pnl": 30.548400000000004,
+  "unrealized_pnl": -41.701,
+  "total_pnl": -11.152599999999996,
+  "open_count": 3,
+  "open_cost": 43.4956,
+  "largest_position_pct": 0.9193737114838134,
   "markets_traded": 22,
   "volume_usdc": 1346.2444,
   "trade_count": 85,
-  "net_deposits": 873.961282,
-  "pnl_vs_deposits": 3.1286290000000463,
-  "time_weighted_return": 0.13501976678063943
+  "net_deposits": 469.961282,
+  "pnl_vs_deposits": -11.166661000000033,
+  "time_weighted_return": 0.0887364968654678
  }
 }
