@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:05:51Z",
+ "updated": "2026-12-18T08:04:57Z",
  "periods": [
   {
    "t": 1794884911.0,
@@ -148,7 +148,7 @@
   "open_cost": 42.481700000000004,
   "largest_position_pct": null,
   "markets_traded": 22,
-  "volume_usdc": 1355.09436,
+  "volume_usdc": 1355.094361,
   "trade_count": 91,
   "net_deposits": 469.961282,
   "pnl_vs_deposits": -12.838280999999995,
